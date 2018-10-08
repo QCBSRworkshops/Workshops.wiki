@@ -27,6 +27,8 @@ git clone https://github.com/QCBSRworkshops/Workshops.git
 
 3. Switch branch: `git checkout workshop3_intro`; Note that you can create and switch branch with a single line of command: `git checkout -b workshop3_intro`
 
+4. **Copy the template files** (names that start with `qcbsR...`) **and assets folder from the repo [`templateWorkshops`](https://github.com/QCBSRworkshops/templateWorkshops)**. You can copy them manually directly in your workshop folder (in this exemple, in the folder call `Workshop01/Workshop01-en`) or you can use the command line : `make copy_css`.
+
 4. Do your changes!
 
 5. Once you are done with your changes on your branch, add and commit : `git add -A`+ `git commit -m "instructive message about what you did" 
