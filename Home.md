@@ -27,8 +27,6 @@ git clone https://github.com/QCBSRworkshops/Workshops.git
 
 3. Switch branch: `git checkout workshop3_intro`; Note that you can create and switch branch with a single line of command: `git checkout -b workshop3_intro`.
 
-4. **Copy the template files** (names that start with `qcbsR...`) **and assets folder from the repo [`templateWorkshops`](https://github.com/QCBSRworkshops/templateWorkshops)**. You can copy them manually directly in your workshop folder (in this exemple, in the folder call `Workshop03/Workshop03-en`) or you can use the command line : `make copy_css`.
-
 4. Do your changes!
 
 5. Once you are done with your changes on your branch, add and commit : `git add -A` and `git commit -m "instructive message about what you did"`. 
@@ -51,4 +49,8 @@ git clone https://github.com/QCBSRworkshops/Workshops.git
 If you are not confortable with GitHub, you can still help us improve the workshops!
 
 If you notice any mistakes or inconsistencies, or if you'd like to make a suggestion, either in form or in content, you're invited to open an [Issue](https://help.github.com/articles/about-issues/). You can follow these simple steps to create a new [Issue](https://help.github.com/articles/creating-an-issue/).
+
+## To modify the template
+
+The template files (names that start with `qcbsR...`) and assets folder that are used to build the final presentations are in the repo [`templateWorkshops`](https://github.com/QCBSRworkshops/templateWorkshops); the version in the workshop folder are only used locally. This means that local modification to the template files will not be used once you pushed. To modify the template, you need to modify from the [`templateWorkshops`](https://github.com/QCBSRworkshops/templateWorkshops), then you can use the command line : `make copy_css` to copy the template files in all the workshop folders.
 
